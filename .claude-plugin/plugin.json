@@ -1,0 +1,26 @@
+{
+  "name": "scam-free-business",
+  "version": "0.1.0",
+  "description": "Free anti-impersonation checks for companies, from the Trusterity team. Brand Under Attack checks whether scammers are using your company's name right now (lookalike domains, fake sites, fake support numbers, customer reports) and gives an action plan. Exec Deepfake Protocol builds a simple call-back and approval protocol against fake CEO requests, cloned voices and deepfake calls.",
+  "author": {
+    "name": "Trusterity",
+    "url": "https://trusterity.io"
+  },
+  "homepage": "https://github.com/IvanShkvarun/scam-free-business",
+  "repository": "https://github.com/IvanShkvarun/scam-free-business",
+  "license": "Apache-2.0",
+  "keywords": [
+    "brand-impersonation",
+    "phishing",
+    "ceo-fraud",
+    "deepfake",
+    "fraud-prevention",
+    "scam-prevention",
+    "security-awareness"
+  ],
+  "displayName": "Scam-Free Business",
+  "documentationUrl": "https://github.com/IvanShkvarun/scam-free-business#readme",
+  "supportUrl": "https://github.com/IvanShkvarun/scam-free-business/issues",
+  "privacyPolicyUrl": "https://trusterity.io/privacy-policy",
+  "termsOfServiceUrl": "https://trusterity.io/terms-of-service"
+}

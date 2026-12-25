@@ -1,0 +1,24 @@
+{
+  "name": "trusterity-business",
+  "description": "Free anti-impersonation and fraud checks for companies, from the Trusterity team.",
+  "owner": {
+    "name": "Trusterity",
+    "url": "https://trusterity.io"
+  },
+  "plugins": [
+    {
+      "name": "scam-free-business",
+      "source": "./",
+      "description": "Free checks for companies: whether scammers are using your brand right now, and a protocol against fake CEO requests and deepfake calls.",
+      "version": "0.1.0",
+      "category": "security",
+      "tags": [
+        "brand-impersonation",
+        "ceo-fraud",
+        "deepfake",
+        "fraud-prevention",
+        "security-awareness"
+      ]
+    }
+  ]
+}
